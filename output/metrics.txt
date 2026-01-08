@@ -1,0 +1,4 @@
+NB Electricity Demand Forecasting Model
+--------------------------------------
+MAE  : 70.43
+RMSE : 87.52
