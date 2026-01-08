@@ -1,3 +1,8 @@
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Time%20Series-orange)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+
 ⚡ NB Electricity Demand Forecasting
 📌 Project Overview
 
